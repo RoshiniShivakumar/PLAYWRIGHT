@@ -11,8 +11,12 @@ test('has title', async ({ page }) => {
 
   await page.locator('#searchBox').fill('Git');
 
-  await expect(
-    page.getByRole('link', { name: 'Git Pocket Guide' })
-  ).toHaveText('Wrong Book Title');
+  // await expect(
+  //   page.getByRole('link', { name: 'Git Pocket Guide' })
+  // ).toHaveText('Wrong Book Title');
 
+await expect(
+  page.getByRole('link', { name: 'Git Pocket Guide' })
+).toHaveText('Git Pocket Guide');
+  
 });
