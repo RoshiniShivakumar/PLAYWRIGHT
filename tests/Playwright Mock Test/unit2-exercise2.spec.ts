@@ -10,9 +10,8 @@ test('DemoQA', async ({ page }) => {
   await page.locator('#subjectsInput').fill('Maths');
   await page.getByRole('option', { name: 'Maths' }).click();
   await page.getByRole('checkbox', { name: 'Reading', exact: true }).check();
-   await page.locator('input[type="file"]').setInputFiles('C:\PLAYWRIGHT\tests\Playwright Mock Test\assets\Screenshot 2026-05-06 125853.png');
-  
-  
+  await page.locator('input[type="file"]').setInputFiles(
+  'tests/Playwright Mock Test/assets/Screenshot 2026-05-06 125853.png');
   await page.locator('#currentAddress').pressSequentially('123 Main Street, Madurai');
   await page.locator('#state').click();
   await page.getByText('NCR', { exact: true }).click();
